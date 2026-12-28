@@ -13,7 +13,7 @@
     "node": ">=20"
   },
   "dependencies": {
-    "@hono/node-server": "^1.19.0",
+    "@hono/node-server": "^2.2.0",
     "@webdecoy/hono": "^0.18.0",
     "hono": "^4.9.0"
   },
